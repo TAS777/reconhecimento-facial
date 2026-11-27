@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+
+# Saída de build (gerada por npm run build:web)
+www/
+
+# APKs
+*.apk
+*.aab
+
+# Fotos de rosto (dados biométricos) - não versionar
+assets/lib/face-api/labels/
+
+# Android (complementa android/.gitignore)
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/.idea/
+android/app/src/main/assets/public/
+
+# Assinatura / segredos
+*.jks
+*.keystore
+keystore.properties
+.env*
+
+# Sistema
+Thumbs.db
+.DS_Store

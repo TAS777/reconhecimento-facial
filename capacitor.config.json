@@ -1,0 +1,9 @@
+{
+  "appId": "com.reconhecimentofacial.app",
+  "appName": "Controle de Acesso",
+  "webDir": "www",
+  "loggingBehavior": "none",
+  "android": {
+    "backgroundColor": "#111111"
+  }
+}
